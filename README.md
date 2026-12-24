@@ -1,3 +1,5 @@
+<img src="logo.svg" width="96" height="96" alt="Logo de Zaone">
+
 # Zaone
 
 Navegador para Windows con pestañas verticales y perfiles separados, hecho con Electron y Chromium.
