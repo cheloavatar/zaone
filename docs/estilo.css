@@ -1,0 +1,26 @@
+:root{color-scheme:light dark;--fondo:light-dark(#fff,#04122b);--texto:light-dark(#011c48,#e9f1ff);--suave:light-dark(#40557a,#a9bcdc);--azul:light-dark(#0062c0,#6cb6ff);--raya:light-dark(#d5e0f0,#1c3560)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.6 'Segoe UI',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--azul)}a:focus-visible{outline:3px solid #fddc02;outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0}
+.banda{padding:clamp(40px,6vw,80px) max(5vw,20px)}
+.dentro{max-width:1120px;margin:auto}
+nav{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap}
+nav a{color:inherit;text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+nav .marca{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;margin-right:auto}
+.portada{background:#011c48;color:#fff;padding-top:20px;padding-bottom:0;overflow:hidden}
+.portada h1{font-size:clamp(36px,5.4vw,60px);max-width:15ch;margin:clamp(32px,5vw,64px) 0 18px}
+.portada p{max-width:56ch;margin:0 0 26px;color:#cfe0fb}
+.boton{display:inline-block;background:#fddc02;color:#011c48;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:12px}.boton:hover{background:#ffe84d}
+.portada small{display:block;margin-top:14px;font-size:14px;color:#a9c4ee}
+.captura{margin-top:clamp(32px,4vw,52px);border-radius:14px 14px 0 0;box-shadow:0 0 0 1px #ffffff2e,0 -10px 90px #0073df99}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(32px,6vw,88px)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:28px}h3{font-size:21px;margin-bottom:8px}
+.dos p{margin:0;color:var(--suave)}
+.nube{background:#0062c0;color:#fff}.nube a{color:#fff}.nube p{color:#e2efff;margin:0 0 16px}.nube h2{margin-bottom:0}
+footer{border-top:1px solid var(--raya)}footer nav{font-size:15px}
+.texto{max-width:720px;margin:auto}.texto h1{font-size:clamp(34px,5vw,48px);margin-bottom:20px}.texto h2{font-size:26px;margin:48px 0 14px}
+.texto li{margin:8px 0}.texto a,.texto code{overflow-wrap:anywhere}
+.barra{background:#011c48;color:#fff;padding:12px max(5vw,20px)}
+@media(max-width:720px){.dos{grid-template-columns:minmax(0,1fr)}.captura{width:170%;max-width:none}}
