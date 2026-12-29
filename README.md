@@ -4,6 +4,8 @@
 
 Navegador para Windows con pestañas verticales y perfiles separados, hecho con Electron y Chromium.
 
+**[Ver la página de Zaone](https://cheloavatar.github.io/zaone/)**
+
 - Perfiles con sus propias pestañas y sesiones, con contraseña y cifrado si quieres.
 - Pestañas fijadas, carpetas y pantalla dividida.
 - Bloqueador de anuncios y rastreadores.
