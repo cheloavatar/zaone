@@ -11,20 +11,29 @@
 <header class="barra"><nav class="dentro"><a class="marca" href="./"><img src="logo.svg" width="40" height="40" alt="">Zaone</a></nav></header>
 <main class="banda"><article class="texto">
 <h1 id="privacidad-de-zaone">Privacidad de Zaone</h1>
-<p>Última actualización: 29 de diciembre de 2026.</p>
-<p>Zaone es un navegador para Windows. No tiene publicidad ni estadísticas de uso, ni servidores propios: no envía tus datos a quien lo hace, ni los vende.</p>
+<p>Última actualización: 1 de enero de 2027.</p>
+<p>Zaone es un navegador para Windows. No tiene publicidad, no envía tus datos a quien lo hace y no los vende. Lo único que le llega a quien lo hace es un <a href="#el-conteo-anonimo">conteo anónimo</a> de cuántos equipos lo usan, que puedes apagar.</p>
 <h2 id="que-guarda-y-donde">Qué guarda, y dónde</h2>
 <p>Todo se guarda en tu equipo, separado por perfil. Solo sale de él si activas la copia en Google Drive, que se explica más abajo.</p>
 <ul>
 <li>Nombre, color, icono y foto de cada perfil.</li>
 <li>Pestañas, carpetas e historial de páginas. El historial se borra a los 90 días, o antes si lo borras tú.</li>
-<li>Lo que guardan las webs que visitas: cookies, caché e inicios de sesión.</li>
+<li>Lo que guardan las webs que visitas: cookies, caché e inicios de sesión. Desde la versión 0.42.0, las cookies se guardan cifradas con la clave de Windows de tu usuario, como en Chrome y Edge.</li>
 <li>La lista de descargas.</li>
 <li>Las extensiones que añadas y lo que ellas guarden.</li>
 <li>Los accesos, artículos, notas y tareas que apuntes.</li>
 <li>Las contraseñas que guardes en su aplicación, siempre cifradas con tu contraseña maestra.</li>
 </ul>
 <p>En los perfiles con contraseña, las pestañas, el historial, lo que apuntes y los datos de las webs se cifran al cerrar Zaone. El nombre, el color, el icono y la foto no se cifran. Mientras el perfil está abierto, sus datos están en el disco sin cifrar. Sin la contraseña no se pueden recuperar.</p>
+<h2 id="el-conteo-anonimo">El conteo anónimo</h2>
+<p>Desde la versión 0.41.0, Zaone avisa una vez al día de que se usó, para saber cuántos equipos lo tienen. Manda solo tres cosas:</p>
+<ul>
+<li>Un número al azar, que no sale de nada de tu equipo ni de ti.</li>
+<li>La versión de Zaone.</li>
+<li>Si es la versión del instalador o la de Microsoft Store.</li>
+</ul>
+<p>No manda las webs que visitas, tus perfiles, tus cuentas ni nada de lo que guardas. El contador apunta ese número una vez por día, sin tu dirección IP, y lo borra a los 400 días. Está en Cloudflare, que como cualquier sitio ve la dirección IP de la conexión.</p>
+<p>Se apaga en Configuración → Privacidad → «Contar que usas Zaone». Al apagarlo, tu equipo olvida el número: si lo vuelves a encender, será otro.</p>
 <h2 id="la-copia-en-google-drive">La copia en Google Drive</h2>
 <p>Es opcional y está apagada hasta que entras con Google en Configuración → Cuenta. Sirve para recuperar tu Zaone en otro equipo.</p>
 <p><strong>Qué pide a Google.</strong> Un solo permiso: ver, crear y borrar sus propios datos en tu Drive. Se guardan en una carpeta oculta de Zaone. Con él no puede ver tus demás archivos. También lee la dirección de correo de esa cuenta, para enseñarte con cuál entraste.</p>
@@ -47,6 +56,7 @@
 <li>Con chromewebstore.google.com y los servidores de Google, si añades extensiones de Chrome: para bajarlas y, una vez al día, para saber si hay versiones nuevas. Google ve cuáles son.</li>
 <li>Con accounts.google.com, oauth2.googleapis.com y www.googleapis.com, solo si usas la copia en Google Drive.</li>
 <li>Con github.com, para saber si hay una versión nueva y bajarla. La versión de Microsoft Store no lo hace: se actualiza desde la tienda.</li>
+<li>Con zaone-conteo.zaone-conteo.workers.dev, una vez al día, para el <a href="#el-conteo-anonimo">conteo anónimo</a>, si no lo apagas.</li>
 </ul>
 <p>Como en cualquier conexión, esos sitios ven tu dirección IP.</p>
 <h2 id="permisos">Permisos</h2>
